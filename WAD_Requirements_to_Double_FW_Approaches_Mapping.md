@@ -28,7 +28,7 @@ This mapping uses only repositories and files that are already in the Double FW 
 | Document accessibility | Covered content includes downloadable documents and public information formats | Structured document design rules for digital, printed and hybrid documentation | [Accessible_documentation_design.md](https://github.com/Double-FW/Accessible_Digital_and_Printed_Documents/blob/main/Accessible_documentation_design.md) | Preserve structure, reading order, headings, tables, PDF/EPUB behaviours, typography and print output. |
 | Complex visuals and maps | Visual content such as charts, graphs and maps must remain usable and understandable | Inclusive design guidance for complex graphical information and map alternatives | [Inclusive_Design_Charts_Maps_and_Complex_Graphics.md](https://github.com/Double-FW/Accessible_Charts_Graphs_and_Maps/blob/main/Inclusive_Design_Charts_Maps_and_Complex_Graphics.md) | Preferred methods include equivalent summaries, structured data, map alternatives and task-based validation. |
 | Accessibility statements and feedback | Public sector bodies must provide accessibility statements and feedback routes | Operational approach to evidence and communication, plus service responsibility in change management | [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-Network-Guidance.md), [Testing_Approach.md](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Testing_Approach.md) | Accessibility maturity is sustained by ownership, monitoring and communication, not only by technical fixes. |
-| Ongoing governance and monitoring | The Directive requires continuous review, monitoring and correction | Synchronised operating model for decisions, traceability, feedback and ongoing alignment | [Synchronistic_Design_Formal_Operating_Model_v0.1.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/main/Synchronistic_Design_Formal_Operating_Model_v0.1.md) | Use explicit operating routines to maintain evidence, update decisions and avoid drift over time. |
+| Ongoing governance and monitoring | The Directive requires continuous review, monitoring and correction | Synchronised operating model for decisions, traceability, feedback and ongoing alignment | [Design Thinking: synchronistic operating cycle (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md) | Use explicit operating routines to maintain evidence, update decisions and avoid drift over time. |
 
 ## 2. Detailed requirement mapping
 
@@ -139,7 +139,7 @@ The WAD guide requires organisations to maintain evidence, public statements and
 
 Relevant repos and files:
 
-- [Synchronistic_Design_Formal_Operating_Model_v0.1.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/main/Synchronistic_Design_Formal_Operating_Model_v0.1.md)
+- [Design Thinking: synchronistic operating cycle (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md)
 - [Accessibility-Champions-Network-Guidance.md](https://github.com/Double-FW/Accessibility-Champions/blob/main/Accessibility-Champions-Network-Guidance.md)
 - [Testing_Approach.md](https://github.com/Double-FW/QA_Accessibility_Testing/blob/main/Testing_Approach.md)
 

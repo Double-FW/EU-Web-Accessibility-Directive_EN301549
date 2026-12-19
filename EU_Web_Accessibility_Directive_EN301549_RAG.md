@@ -13,6 +13,10 @@ legal_verification_scope: "limited EU authority cross-check only; not a comprehe
 
 # EU Web Accessibility Directive and EN 301 549
 
+## Current design reference — 19 December 2026
+
+For present-day design coordination, review [Design Thinking: synchronistic operating cycle](https://github.com/Double-FW/Design_Thinking/blob/main/operating-model/alignment-and-routing/synchronistic-operating-cycle.md). Design Thinking is draft for review, not production approved. The historical source bodies, original references and pinned source hashes below are unchanged; use this note for current routing rather than treating old links as current guidance. This change does not establish compliance or observed outcomes.
+
 ## Reference scope
 
 Public-sector web/app accessibility scope, explanatory WAD duties, EN assessment logic, statements, feedback, monitoring, requirement-to-test mapping and bounded AI-assisted evidence collection. The complete matrix and source-authored test prompt library are retained as reference content, not as proof of executed tests or a separately created activity/prompt guide.
